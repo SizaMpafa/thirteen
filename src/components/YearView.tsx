@@ -19,7 +19,7 @@ export function YearView({ initialYear }: YearViewProps) {
 
   // Must call hooks inside the component
   const isMobile = useMediaQuery('(max-width: 768px)');
-  const gridCols = isMobile ? 2 : 4;
+  const gridCols = isMobile ? 3 : 4;
 
   useEffect(() => {
     if (today && !initialYear) {
