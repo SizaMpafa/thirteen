@@ -1,7 +1,10 @@
 // src/components/WhyView.tsx
 import { theme } from '../constants/theme';
+import {useCalendar} from '../hooks/useCalendar';
 
 export function WhyView() {
+  // const { today} = useCalendar();
+
   return (
     <div style={styles.container}>
       <h1 style={styles.title}>Why August, Not January?</h1>
@@ -58,7 +61,7 @@ export function WhyView() {
           Let me not act clever and fail to give credit where it is due. Under the brilliant tutelage of <strong>HSRM.  Imboni Dr. uZwi-leZwe Radebe (iNkosi YamaKhosi Omoya)</strong> and the <strong>African Hidden Voices (AHV)</strong> research team at <strong>The Revelation Institution A Spiritual Home(TRISH)</strong>, this is what I have learned, unlearned, and relearned in the journey of going back to find my true African roots. I did not accept this knowledge blindly. While my sources, especially HSRM, have thoroughly validated themselves through precision events, internal alignment, and external proof leaving no room for doubt, it remains vital to stand as a knower rather than a mere believer. If you seek absolute truth, conduct your own intensive research into the exact geometric alignments that perfected in the cosmos during the month of <strong>July 2026</strong>.
         </p>
 
-        <p style={styles.greetings}>HAPPY 2027!</p>
+        <p style={styles.greetings}>HAPPY {useCalendar().today?.year}!</p>
         <div style={styles.footer}>
               <p style={styles.tagline}>
                 <span style={{ color: theme.pastText }}>P</span>
