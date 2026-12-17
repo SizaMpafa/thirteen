@@ -195,8 +195,8 @@ const styles = {
   container: {
     display: 'flex',
     flexDirection: 'column' as const,
-    height: 'calc(100dvh - 84px)', // fits above your bottom navbar
-    maxHeight: 'calc(100dvh - 84px)',
+    height: 'calc(100dvh - 1px)', // fits above your bottom navbar
+    maxHeight: 'calc(100dvh - 60px)',
     padding: '6px 8px 8px',
     boxSizing: 'border-box' as const,
     color: theme.text,
